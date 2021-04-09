@@ -6,7 +6,7 @@ This page describes all of the Matlab functions written by the group that are us
 **bpsk_mod.m **- used to generate a Barker code of length n, where n is specified by the user in the GUI  
 **costas_code.m** - used to generate a costas coded sinusoid to be used with the GUI version of the SAR simulator  
 **golay2.m** - used to generate a Golay signal to be used in the GUI  
-*** All of the signals above are described in more detail in the "Signals" page in this wiki ***  
+*** All of the signals above are described in more detail in the [Signals](https://github.com/corbitjb/Senior_Design_2021/wiki/Signals) page in this wiki ***  
 
 ### GUI Utilities
 **SignalStudio.mlapp** - This is the app that creates a GUI for use in the SAR simulator. The app was created in Matlab's App Designer, and it is called in SARSimulator_v4.m. The SAR simulator waits for the simulate button to be clicked in the GUI. When the button is clicked, the values are captured and the simulation begins. This app allows the user to compare two signals side-by-side using a constant number of cross-range stops and carrier frequency. The checkboxes in the bottom right are simply used as flags along with an if statement in the simulator file to determine if a piece of code should be executed.  
