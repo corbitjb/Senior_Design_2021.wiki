@@ -3,7 +3,7 @@ This page describes all of the Matlab functions written by the group that are us
 ### Signals
 **chirp_v1.m** - used for generating a chirp signal in the non-GUI version of the SAR simulator  
 **chirp_v4.m** - used for generating a chirp signal in the GUI version  
-**bpsk_mod.m **- used to generate a Barker code of length n, where n is specified by the user in the GUI  
+**bpsk_mod.m** - used to generate a Barker code of length n, where n is specified by the user in the GUI  
 **costas_code.m** - used to generate a costas coded sinusoid to be used with the GUI version of the SAR simulator  
 **golay2.m** - used to generate a Golay signal to be used in the GUI  
 *** All of the signals above are described in more detail in the [Signals](https://github.com/corbitjb/Senior_Design_2021/wiki/Signals) page in this wiki ***  
