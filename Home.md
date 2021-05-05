@@ -12,7 +12,7 @@ In order to run SARSimulator_v5, the following files must be downloaded:
 "bpsk_mod.m"  
 "costas_code.m"  
 "golay2.m"  
-"one for filtering"  
+"adaptiveFilter.m"  
 "SigStudioFinal.mlapp"  
 
 Thanks for your interest in our project!
